@@ -54,8 +54,8 @@ Calculate mean, median, standard deviation, and count for mpg (miles per gallon)
 #| autorun: false
 summary_stats <- data %>%
   summarise(
-    mean_mpg = mean(mpg),
-    median_mpg = median(mpg),
+    mean_mpg = mean(___),
+    median_mpg = median(___),
     sd_mpg = sd(mpg),
     count = n()
   )
