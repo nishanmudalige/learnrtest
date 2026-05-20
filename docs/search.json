@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "tutorial_intro_to_r.html",
+    "href": "tutorial_intro_to_r.html",
+    "title": "Tutorial: Introduction to R",
+    "section": "",
+    "text": "Objective Learn how to compute summary statistics and create basic plots using dplyr and ggplot2, two core packages from the tidyverse.\n\nSetup\n\n\nLoad necessary packages\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nExample Data\n\nWe’ll use the built-in mtcars dataset for demonstration.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nSummary Statistics\n\nCalculate mean, median, standard deviation, and count for mpg (miles per gallon).\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nYou can also group by a categorical variable, e.g., number of cylinders (cyl):\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nBasic Plots with ggplot2\n\nScatter plot of mpg vs wt (weight):\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nBoxplot of mpg by number of cylinders:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nExercise (Optional)\n\nCompute the mean horsepower (hp) for each cylinder group and create a bar plot of these means.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  }
+]
